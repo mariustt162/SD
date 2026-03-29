@@ -1,0 +1,108 @@
+@import "~bootstrap/scss/bootstrap";
+
+$ink: #15233b;
+$accent: #d95d39;
+$sea: #2a7f98;
+
+body {
+    background:
+        radial-gradient(circle at top right, rgba(217, 93, 57, 0.22), transparent 24%),
+        radial-gradient(circle at left bottom, rgba(42, 127, 152, 0.2), transparent 28%),
+        linear-gradient(135deg, #f8f4eb 0%, #f0e4cf 100%);
+    color: $ink;
+    font-family: Georgia, "Times New Roman", serif;
+    min-height: 100vh;
+}
+
+.app-shell {
+    min-height: 100vh;
+}
+
+.hero-card,
+.panel-card,
+.conference-card,
+.form-card {
+    backdrop-filter: blur(8px);
+    background: rgba(255, 255, 255, 0.82);
+    border: 1px solid rgba(21, 35, 59, 0.08);
+    border-radius: 1.5rem;
+    box-shadow: 0 20px 45px rgba(21, 35, 59, 0.08);
+}
+
+.hero-card {
+    overflow: hidden;
+    position: relative;
+}
+
+.hero-card::after {
+    background: linear-gradient(120deg, rgba(217, 93, 57, 0.16), transparent 45%);
+    content: "";
+    inset: 0;
+    position: absolute;
+}
+
+.hero-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+.brand-mark {
+    color: $accent;
+    font-size: 1.8rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.navbar {
+    background: rgba(21, 35, 59, 0.92);
+}
+
+.navbar .nav-link,
+.navbar-brand,
+.navbar-text {
+    color: #fff !important;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, $accent, #b64b2d);
+    border-color: transparent;
+}
+
+.btn-outline-primary {
+    border-color: $sea;
+    color: $sea;
+}
+
+.btn-outline-primary:hover {
+    background: $sea;
+    border-color: $sea;
+}
+
+.section-title {
+    font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+.stat-pill {
+    background: rgba(42, 127, 152, 0.12);
+    border-radius: 999px;
+    color: $sea;
+    display: inline-flex;
+    font-size: 0.85rem;
+    font-weight: 700;
+    gap: 0.5rem;
+    padding: 0.5rem 0.9rem;
+    text-transform: uppercase;
+}
+
+.conference-meta {
+    color: #516078;
+    font-size: 0.95rem;
+}
+
+.table thead th {
+    background: rgba(21, 35, 59, 0.06);
+}
+
+.auth-card {
+    max-width: 34rem;
+}
